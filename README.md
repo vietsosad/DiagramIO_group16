@@ -1,6 +1,6 @@
 # DiagramIO
 
-[![CI](https://github.com/vietsosad/DiagramIO_16/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vietsosad/DiagramIO_16/actions/workflows/ci.yml)
+[![CI](https://github.com/vietsosad/DiagramIO_group16/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vietsosad/DiagramIO_group16/actions/workflows/ci.yml)
 
 DiagramIO là backend REST API (JSON) cho một web vẽ sơ đồ UML và ERD trực tuyến: quản lý tài khoản, lưu trữ sơ đồ, lịch sử phiên bản và chia sẻ sơ đồ qua link. Đây là bài tập lớn môn Kiến trúc phần mềm, gồm hai pha:
 
@@ -11,7 +11,7 @@ DiagramIO là backend REST API (JSON) cho một web vẽ sơ đồ UML và ERD t
 |---|---|---|
 | Lê Hoàng Việt | 23020169 | Toàn bộ pha 2: phép đo hiệu năng (M0), tối ưu truy cập dữ liệu (B1), cache hai tầng và HTTP conditional request (B2), cache xác thực link chia sẻ (B3), rà soát và gia cố, CI, đóng gói |
 
-Mã nguồn pha 1 (baseline) kế thừa từ repo gốc [Phamminh161005/DiagramIO](https://github.com/Phamminh161005/DiagramIO); repo này là bản fork, nơi thực hiện pha 2.
+Mã nguồn pha 1 (baseline) kế thừa từ repo [Phamminh161005/DiagramIO](https://github.com/Phamminh161005/DiagramIO); toàn bộ lịch sử commit được giữ nguyên trong repo này, nơi thực hiện pha 2.
 
 ## 1. Bài toán và phạm vi
 
